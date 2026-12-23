@@ -736,6 +736,19 @@
           </div>
         </article>
 
+        <article class="product-card" data-cat="blind">
+          <div class="product-img"><img src="honeycomb-shade.png" alt="허니콤 쉐이드 블라인드 시공"></div>
+          <div class="product-body">
+            <span class="product-tag">블라인드</span>
+            <h3 class="product-title">허니콤 쉐이드</h3>
+            <p class="product-desc">벌집 모양 공기층이 열기와 한기를 막아 사계절 냉·난방 효율과 포근한 채광을 함께 챙깁니다.</p>
+            <div class="product-foot">
+              <span>단열·방음 우수</span>
+              <button class="product-link" type="button" data-pick="honeycomb">견적에 담기</button>
+            </div>
+          </div>
+        </article>
+
         <article class="product-card" data-cat="curtain">
           <div class="product-img"><img src="curtain-linen.png" alt="맞춤 커튼 시공"></div>
           <div class="product-body">
@@ -794,6 +807,7 @@
               <option value="combi">콤비 블라인드 (기본)</option>
               <option value="triple">트리플 블라인드</option>
               <option value="wood">우드 블라인드</option>
+              <option value="honeycomb">허니콤 쉐이드</option>
               <option value="curtain">커튼 (맞춤 제작 · 높이 무관)</option>
             </select>
           </label>
@@ -931,8 +945,9 @@
     const RATES = {
       combi:   { name: "콤비 블라인드 (기본)", mode: "area",  unit: 15000 },
       triple:  { name: "트리플 블라인드",      mode: "area",  unit: 20000 },
-      wood:    { name: "우드 블라인드",        mode: "area",  unit: 25000 },
-      curtain: { name: "커튼 (맞춤 제작)",     mode: "width", unit: 95000, stepCm: 130 }
+      wood:      { name: "우드 블라인드",        mode: "area",  unit: 25000 },
+      honeycomb: { name: "허니콤 쉐이드",        mode: "area",  unit: 25000 },
+      curtain:   { name: "커튼 (맞춤 제작)",     mode: "width", unit: 95000, stepCm: 130 }
     };
 
     const typeEl = document.getElementById("calcType");
