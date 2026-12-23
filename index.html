@@ -919,7 +919,7 @@
             <textarea id="fMemo" placeholder="예: 거실 우드 블라인드, 안방 이중 커튼 실측 희망합니다."></textarea>
           </label>
           <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
-            <button type="submit" class="btn btn-primary">상담 신청 저장</button>
+            <button id="submitBtn" type="submit" class="btn btn-primary">상담 신청 보내기</button>
             <a href="https://pf.kakao.com/_HcyDX/chat" class="btn btn-outline">카카오톡 문의</a>
             <a href="tel:01067084623" class="btn btn-outline">바로 전화하기</a>
           </div>
@@ -1039,26 +1039,59 @@
       document.getElementById("consult").scrollIntoView({ behavior: "smooth" });
     });
 
-    // Consultation form (saved individually in localStorage)
+    // Consultation form (real email delivery via Formsubmit -> gusdnr0522@gmail.com)
     const form = document.getElementById("consultForm");
     const status = document.getElementById("formStatus");
-    form.addEventListener("submit", (e) => {
+    const submitBtn = document.getElementById("submitBtn");
+    form.addEventListener("submit", async (e) => {
       e.preventDefault();
-      const id = "inquiry_" + Date.now();
-      const payload = {
-        name: document.getElementById("fName").value.trim(),
-        phone: document.getElementById("fPhone").value.trim(),
-        region: document.getElementById("fRegion").value.trim(),
-        date: document.getElementById("fDate").value,
-        memo: memoEl.value.trim(),
-        at: new Date().toISOString()
-      };
+      const name = document.getElementById("fName").value.trim();
+      const phone = document.getElementById("fPhone").value.trim();
+      const region = document.getElementById("fRegion").value.trim();
+      const date = document.getElementById("fDate").value;
+      const memo = memoEl.value.trim();
+      if (!name || !phone || !region) return;
+
+      const originalLabel = submitBtn.textContent;
+      submitBtn.disabled = true;
+      submitBtn.textContent = "접수 중...";
+      status.classList.remove("show");
+
+      const sentAt = new Date().toLocaleString("ko-KR", { timeZone: "Asia/Seoul" });
       try {
-        localStorage.setItem(id, JSON.stringify(payload));
-      } catch (_) {}
-      status.textContent = `${payload.name}님(${payload.region})의 상담 신청 내용이 시안에 임시 저장되었어요. 실제 운영 시에는 전화·카카오 채널·알림으로 연결해 드릴 수 있습니다.`;
-      status.classList.add("show");
-      form.reset();
+        const res = await fetch("https://formsubmit.co/ajax/gusdnr0522@gmail.com", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Accept": "application/json"
+          },
+          body: JSON.stringify({
+            _subject: `[봄울블라인드] 무료 실측·상담 신청 - ${name} (${region})`,
+            _template: "table",
+            _captcha: "false",
+            성함: name,
+            연락처: phone,
+            시공지역: region,
+            방문희망일: date || "미정",
+            문의내용: memo || "(입력 없음)",
+            접수시각: sentAt
+          })
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || data.success === "false" || data.success === false) {
+          throw new Error(data.message || "submit failed");
+        }
+        status.textContent = `${name}님(${region})의 무료 실측·상담 신청이 정상 접수되었습니다. 확인 후 빠르게 연락드리겠습니다!`;
+        status.classList.add("show");
+        form.reset();
+        memoEl.value = "";
+      } catch (err) {
+        status.textContent = "전송 중 일시적인 오류가 발생했어요. 급하시면 010-6708-4623 전화 또는 카카오톡 채널(@bomwoolblind)로 바로 문의해 주세요!";
+        status.classList.add("show");
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalLabel;
+      }
     });
   })();
 </script>
