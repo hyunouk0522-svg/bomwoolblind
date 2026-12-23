@@ -1039,7 +1039,7 @@
       document.getElementById("consult").scrollIntoView({ behavior: "smooth" });
     });
 
-    // Consultation form (real email delivery via Formsubmit -> gusdnr0522@gmail.com)
+    // Consultation form (real email delivery via Web3Forms -> gusdnr0522@gmail.com)
     const form = document.getElementById("consultForm");
     const status = document.getElementById("formStatus");
     const submitBtn = document.getElementById("submitBtn");
@@ -1056,19 +1056,22 @@
       submitBtn.disabled = true;
       submitBtn.textContent = "접수 중...";
       status.classList.remove("show");
+      status.style.background = "";
+      status.style.borderColor = "";
+      status.style.color = "";
 
       const sentAt = new Date().toLocaleString("ko-KR", { timeZone: "Asia/Seoul" });
       try {
-        const res = await fetch("https://formsubmit.co/ajax/gusdnr0522@gmail.com", {
+        const res = await fetch("https://api.web3forms.com/submit", {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
             "Accept": "application/json"
           },
           body: JSON.stringify({
-            _subject: `[봄울블라인드] 무료 실측·상담 신청 - ${name} (${region})`,
-            _template: "table",
-            _captcha: "false",
+            access_key: "8f8f1c80-21dc-46b4-86b9-979d500d7c0a",
+            subject: `[봄울블라인드] 무료 실측·상담 신청 - ${name} (${region})`,
+            from_name: "봄울블라인드 홈페이지",
             성함: name,
             연락처: phone,
             시공지역: region,
@@ -1078,15 +1081,28 @@
           })
         });
         const data = await res.json().catch(() => ({}));
-        if (!res.ok || data.success === "false" || data.success === false) {
+        if (!res.ok || !data.success) {
           throw new Error(data.message || "submit failed");
         }
-        status.textContent = `${name}님(${region})의 무료 실측·상담 신청이 정상 접수되었습니다. 확인 후 빠르게 연락드리겠습니다!`;
+        status.innerHTML = `<strong>✅ 상담 신청이 정상 접수되었습니다!</strong><br>${name}님(${region}) · 연락처 ${phone}<br>확인 후 빠르게 연락드리겠습니다.`;
+        status.style.background = "#ECF7EF";
+        status.style.border = "1.5px solid #2E854A";
+        status.style.color = "#1B4D2B";
+        status.style.padding = "14px 16px";
+        status.style.borderRadius = "12px";
+        status.style.lineHeight = "1.6";
         status.classList.add("show");
+        status.scrollIntoView({ behavior: "smooth", block: "center" });
         form.reset();
         memoEl.value = "";
       } catch (err) {
-        status.textContent = "전송 중 일시적인 오류가 발생했어요. 급하시면 010-6708-4623 전화 또는 카카오톡 채널(@bomwoolblind)로 바로 문의해 주세요!";
+        status.innerHTML = `<strong>⚠️ 일시적인 전송 오류가 발생했어요.</strong><br>급하시면 <a href="tel:01067084623" style="font-weight:700;text-decoration:underline;">010-6708-4623</a> 전화 또는 <a href="https://pf.kakao.com/_HcyDX/chat" style="font-weight:700;text-decoration:underline;">카카오톡 채널(@bomwoolblind)</a>로 바로 문의해 주세요!`;
+        status.style.background = "#FDF1F0";
+        status.style.border = "1.5px solid #C94A38";
+        status.style.color = "#7D261B";
+        status.style.padding = "14px 16px";
+        status.style.borderRadius = "12px";
+        status.style.lineHeight = "1.6";
         status.classList.add("show");
       } finally {
         submitBtn.disabled = false;
