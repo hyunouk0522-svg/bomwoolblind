@@ -1,0 +1,1051 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>봄울블라인드 · 서울남부·경기남부 맞춤 커튼·블라인드</title>
+<meta name="description" content="봄울블라인드 — 서울 남부·경기 남부 전 지역 방문 실측부터 맞춤 제작·시공까지. 우드·콤비·트리플 블라인드, 맞춤 커튼, 전동 시스템 무료 실측 상담.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="logo.png" type="image/png">
+<!-- Open Graph / link preview -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="봄울블라인드">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="봄울블라인드 · 서울남부·경기남부 맞춤 커튼·블라인드">
+<meta property="og:description" content="서울 남부·경기 남부 전 지역 방문 실측부터 맞춤 제작·시공까지. 우드·콤비·트리플 블라인드, 맞춤 커튼, 전동 시스템 무료 실측 상담.">
+<meta property="og:url" content="https://bomwoolblind.kr/">
+<meta property="og:image" content="https://bomwoolblind.kr/hero.png">
+<meta property="og:image:width" content="1152">
+<meta property="og:image:height" content="864">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="봄울블라인드 · 서울남부·경기남부 맞춤 커튼·블라인드">
+<meta name="twitter:description" content="서울 남부·경기 남부 전 지역 방문 실측부터 맞춤 제작·시공까지. 무료 실측 상담.">
+<meta name="twitter:image" content="https://bomwoolblind.kr/hero.png">
+<!-- Webfonts: Pretendard (body) + Hahmlet (headings) -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@400;500;600;700&display=swap">
+<style>
+  /*
+    Concept:
+    1) A rolled linen swatch book on a warm oak worktable (cream ground, tactile hairline borders, sage ribbon accent)
+    2) A sunlit slatted wood venetian blind frame (horizontal rhythm lines, golden morning shadows)
+    3) An architectural studio sample wall (dark slate backing with pegged fabric squares)
+    Chosen: #1 warm linen swatch book fused with #2 gentle horizontal slat rhythm — uniquely fitting "봄울블라인드" (spring + soft wool/fabric + blinds), grounded in exact #F6F1E8 matching logo.png.
+  */
+  :root {
+    --bg: #FFFFFF;
+    --surface: #FFFFFF;
+    --surface-alt: #FCF8F2;
+    --ink: #252824;
+    --ink-muted: #5B6057;
+    --sage: #588A56;
+    --sage-dark: #427041;
+    --sage-soft: rgba(88, 138, 86, 0.12);
+    --spring: #F7C6C8;
+    --summer: #A8D1A3;
+    --autumn: #F6C59E;
+    --winter: #C2DDF0;
+    --line: rgba(37, 40, 36, 0.08);
+    --shadow: 0 12px 32px rgba(100, 92, 76, 0.06);
+    --radius: 20px;
+    --maxw: 1080px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1A1D18;
+      --surface: #232720;
+      --surface-alt: #2B3027;
+      --ink: #F2EEE6;
+      --ink-muted: #B8BEB0;
+      --sage: #8FA376;
+      --sage-dark: #A5B88E;
+      --sage-soft: rgba(143, 163, 118, 0.16);
+      --line: rgba(242, 238, 230, 0.14);
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(960px 520px at 88% 0%, rgba(247, 198, 200, 0.28), transparent 62%),
+      radial-gradient(860px 480px at 8% 4%, rgba(194, 221, 240, 0.30), transparent 60%),
+      radial-gradient(780px 460px at 52% 48%, rgba(168, 209, 163, 0.15), transparent 62%),
+      radial-gradient(820px 440px at 82% 96%, rgba(246, 197, 158, 0.24), transparent 60%),
+      var(--bg);
+    color: var(--ink);
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  img { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+  button, input, select, textarea { font-family: inherit; color: inherit; }
+
+  .container {
+    width: 100%;
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* Header */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: color-mix(in srgb, var(--bg) 90%, transparent);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-inner {
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+  }
+  .brand-logo {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    object-fit: cover;
+    border: 1px solid var(--line);
+    background: #F6F1E8;
+  }
+  .brand-name {
+    font-family: "Hahmlet", serif;
+    font-weight: 700;
+    font-size: 19px;
+    letter-spacing: -0.02em;
+  }
+  .nav-links {
+    display: none;
+    gap: 22px;
+    font-size: 14px;
+    color: var(--ink-muted);
+    font-weight: 500;
+  }
+  .nav-links a:hover { color: var(--ink); }
+  .nav-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    padding: 0 16px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #5E8B5B 0%, #487347 100%);
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    box-shadow: 0 6px 16px rgba(72, 115, 71, 0.22);
+  }
+  @media (prefers-color-scheme: dark) {
+    .nav-cta { color: #1A1D18; }
+  }
+  @media (min-width: 760px) {
+    .nav-links { display: flex; }
+  }
+
+  /* Hero */
+  .hero {
+    padding: 20px 0 36px;
+  }
+  .hero-grid {
+    display: grid;
+    gap: 24px;
+    align-items: center;
+  }
+  @media (min-width: 820px) {
+    .hero { padding: 36px 0 56px; }
+    .hero-grid { grid-template-columns: 1.05fr 1fr; gap: 40px; }
+  }
+  .hero-copy h1 {
+    font-family: "Hahmlet", serif;
+    font-size: clamp(30px, 6vw, 48px);
+    line-height: 1.24;
+    letter-spacing: -0.03em;
+    margin: 0 0 16px;
+    font-weight: 600;
+  }
+  .hero-copy p {
+    margin: 0 0 24px;
+    font-size: 16px;
+    color: var(--ink-muted);
+    max-width: 44ch;
+  }
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 0 22px;
+    border-radius: 999px;
+    font-size: 15px;
+    font-weight: 600;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: transform 0.12s ease, background 0.15s ease;
+  }
+  .btn:active { transform: scale(0.98); }
+  .btn-primary {
+    background: linear-gradient(135deg, #5E8B5B 0%, #487347 100%);
+    color: #FFFFFF;
+    box-shadow: 0 8px 20px rgba(72, 115, 71, 0.22);
+  }
+  @media (prefers-color-scheme: dark) {
+    .btn-primary { color: #1A1D18; }
+  }
+  .btn-outline {
+    background: transparent;
+    border-color: var(--line);
+    color: var(--ink);
+  }
+  .hero-meta {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+  }
+  .meta-item strong {
+    display: block;
+    font-family: "Hahmlet", serif;
+    font-size: 17px;
+    margin-bottom: 2px;
+  }
+  .meta-item span {
+    font-size: 13px;
+    color: var(--ink-muted);
+  }
+  .hero-visual {
+    position: relative;
+    border-radius: 26px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    box-shadow: 0 20px 48px rgba(105, 91, 67, 0.14);
+    aspect-ratio: 4 / 3;
+    background: var(--surface-alt);
+  }
+  .hero-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* Section common */
+  section {
+    padding: 40px 0;
+    border-top: 1px solid var(--line);
+  }
+  @media (min-width: 760px) {
+    section { padding: 64px 0; }
+  }
+  .sec-head {
+    margin-bottom: 24px;
+  }
+  .sec-head h2 {
+    font-family: "Hahmlet", serif;
+    font-size: clamp(24px, 4.5vw, 32px);
+    margin: 0 0 8px;
+    letter-spacing: -0.025em;
+  }
+  .sec-head p {
+    margin: 0;
+    color: var(--ink-muted);
+    font-size: 15px;
+  }
+
+  /* Tabs */
+  .tabs {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    margin-bottom: 20px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .tab-btn {
+    flex: 0 0 auto;
+    min-height: 44px;
+    padding: 0 18px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink-muted);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .tab-btn.active {
+    background: var(--ink);
+    color: var(--bg);
+    border-color: var(--ink);
+  }
+
+  /* Product Grid */
+  .product-grid {
+    display: grid;
+    gap: 16px;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 680px) {
+    .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (min-width: 960px) {
+    .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  .product-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--shadow);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+  }
+  .product-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 40px rgba(96, 84, 62, 0.12);
+  }
+  .product-card[hidden] { display: none; }
+  .product-img {
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: var(--surface-alt);
+  }
+  .product-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .product-body {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+  }
+  .product-tag {
+    display: inline-flex;
+    align-self: flex-start;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--sage-soft);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--sage-dark);
+  }
+  .product-title {
+    font-family: "Hahmlet", serif;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+  }
+  .product-desc {
+    font-size: 14px;
+    color: var(--ink-muted);
+    margin: 0;
+    flex: 1;
+  }
+  .product-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+    font-size: 14px;
+  }
+  .product-link {
+    min-height: 36px;
+    padding: 0 12px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: transparent;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  /* Calculator */
+  .calc-box {
+    background: linear-gradient(145deg, #FFFFFF 0%, #FFF9F1 100%);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 20px;
+    display: grid;
+    gap: 24px;
+    box-shadow: var(--shadow);
+  }
+  @media (min-width: 780px) {
+    .calc-box {
+      padding: 28px;
+      grid-template-columns: 1.15fr 0.85fr;
+      align-items: center;
+    }
+  }
+  .field-grid {
+    display: grid;
+    gap: 14px;
+  }
+  .field-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  label.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink-muted);
+  }
+  .input, select, textarea {
+    width: 100%;
+    min-height: 46px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    font-size: 15px;
+  }
+  textarea {
+    min-height: 92px;
+    resize: vertical;
+  }
+  .calc-result {
+    background: var(--surface-alt);
+    border-radius: 16px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .calc-label {
+    font-size: 13px;
+    color: var(--ink-muted);
+    font-weight: 600;
+  }
+  .calc-price {
+    font-family: "Hahmlet", serif;
+    font-size: clamp(26px, 5vw, 34px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  .calc-detail {
+    font-size: 13px;
+    color: var(--ink-muted);
+    margin: 0;
+  }
+
+  /* Process & Regions */
+  .steps {
+    display: grid;
+    gap: 12px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  @media (min-width: 780px) {
+    .steps { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  }
+  .step {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 18px;
+  }
+  .step-num {
+    font-family: "Hahmlet", serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--sage-dark);
+    margin-bottom: 6px;
+  }
+  .step strong {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 4px;
+  }
+  .step p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--ink-muted);
+  }
+
+  .region-grid {
+    display: grid;
+    gap: 14px;
+    margin-top: 20px;
+  }
+  @media (min-width: 720px) {
+    .region-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  .region-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 18px;
+  }
+  .region-card h3 {
+    font-family: "Hahmlet", serif;
+    font-size: 17px;
+    margin: 0 0 8px;
+  }
+  .region-card p {
+    margin: 0;
+    font-size: 14px;
+    color: var(--ink-muted);
+    line-height: 1.7;
+  }
+
+  /* Consultation Form */
+  .form-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 20px;
+  }
+  @media (min-width: 760px) {
+    .form-card { padding: 28px; }
+  }
+  .form-status {
+    margin-top: 12px;
+    padding: 14px 16px;
+    border-radius: 12px;
+    background: var(--sage-soft);
+    color: var(--ink);
+    font-size: 14px;
+    display: none;
+  }
+  .form-status.show { display: block; }
+
+  /* Brand Identity Showcase */
+  .brand-showcase {
+    display: grid;
+    gap: 20px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 20px;
+    align-items: center;
+  }
+  @media (min-width: 720px) {
+    .brand-showcase {
+      grid-template-columns: 200px 1fr;
+      padding: 28px;
+    }
+  }
+  .logo-frame {
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    background: #F6F1E8;
+    aspect-ratio: 1 / 1;
+    max-width: 220px;
+  }
+  .logo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 28px 0 40px;
+    color: var(--ink-muted);
+    font-size: 13px;
+  }
+  .foot-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  @media (min-width: 700px) {
+    .foot-inner {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav-inner">
+    <a href="#top" class="brand">
+      <img src="logo.png" alt="봄울블라인드 로고" class="brand-logo">
+      <span class="brand-name">봄울블라인드</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#products">취급 품목</a>
+      <a href="#estimate">간편 견적</a>
+      <a href="#area">시공 지역</a>
+      <a href="#consult">상담 신청</a>
+    </nav>
+    <a href="#consult" class="nav-cta">무료 실측 신청</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <h1>봄·여름·가을·겨울,<br>사계절이 편안한 창</h1>
+        <p><strong>봄울블라인드</strong>는 봄·여름·가을·겨울의 줄임말입니다. 계절마다 달라지는 햇빛과 온도에 맞춰, 서울 남부·경기 남부 전 지역 방문 실측부터 맞춤 제작·깔끔한 시공까지 함께합니다.</p>
+        <div class="hero-actions">
+          <a href="#estimate" class="btn btn-primary">간편 예상 견적</a>
+          <a href="https://pf.kakao.com/_HcyDX/chat" class="btn btn-outline">카카오톡 상담</a>
+          <a href="tel:01067084623" class="btn btn-outline">010-6708-4623</a>
+        </div>
+        <div class="hero-meta">
+          <div class="meta-item">
+            <strong>전 품목 시공</strong>
+            <span>블라인드 · 커튼 전체</span>
+          </div>
+          <div class="meta-item">
+            <strong>서울·경기 남부</strong>
+            <span>직접 방문 실측</span>
+          </div>
+          <div class="meta-item">
+            <strong>맞춤 제작</strong>
+            <span>실측 후 정밀 시공</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="hero.png" alt="봄울블라인드 거실 커튼과 우드 블라인드 시공 예시">
+      </div>
+    </div>
+  </div>
+
+  <!-- Brand Mark -->
+  <section id="brand">
+    <div class="container">
+      <div class="brand-showcase">
+        <div class="logo-frame">
+          <img src="logo.png" alt="봄울블라인드 심볼 로고">
+        </div>
+        <div>
+          <h2 style="font-family:'Hahmlet',serif;font-size:24px;margin:0 0 8px;">봄울블라인드 · 봄·여름·가을·겨울</h2>
+          <p style="margin:0 0 14px;color:var(--ink-muted);font-size:15px;">한 그루의 나무에 봄의 꽃, 여름의 푸른 열매, 가을의 감과 사과, 겨울의 눈꽃 열매까지 사계절의 풍성함을 담았습니다. 계절이 바뀌어도 일 년 내내 편안하고 쾌적한 창을 제안합니다.</p>
+          <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:16px;">
+            <div style="background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px;text-align:center;">
+              <span style="display:inline-block;width:100%;height:6px;border-radius:99px;background:#7A9165;margin-bottom:6px;"></span>
+              <strong style="display:block;font-size:13px;">봄</strong>
+              <span style="font-size:12px;color:var(--ink-muted);">부드러운 채광</span>
+            </div>
+            <div style="background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px;text-align:center;">
+              <span style="display:inline-block;width:100%;height:6px;border-radius:99px;background:#6E8FA0;margin-bottom:6px;"></span>
+              <strong style="display:block;font-size:13px;">여름</strong>
+              <span style="font-size:12px;color:var(--ink-muted);">강한 빛·차열</span>
+            </div>
+            <div style="background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px;text-align:center;">
+              <span style="display:inline-block;width:100%;height:6px;border-radius:99px;background:#C2845A;margin-bottom:6px;"></span>
+              <strong style="display:block;font-size:13px;">가을</strong>
+              <span style="font-size:12px;color:var(--ink-muted);">따뜻한 무드</span>
+            </div>
+            <div style="background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px;text-align:center;">
+              <span style="display:inline-block;width:100%;height:6px;border-radius:99px;background:#8F908B;margin-bottom:6px;"></span>
+              <strong style="display:block;font-size:13px;">겨울</strong>
+              <span style="font-size:12px;color:var(--ink-muted);">외풍·단열</span>
+            </div>
+          </div>
+          <a href="https://pf.kakao.com/_HcyDX/chat" class="btn btn-outline" style="min-height:42px;font-size:14px;">카카오톡 상담</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products">
+    <div class="container">
+      <div class="sec-head">
+        <h2>취급 품목</h2>
+        <p>블라인드와 커튼 어떤 제품이든 샘플북을 직접 들고 방문해 공간 톤에 맞춰 상담해 드립니다.</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="품목 분류">
+        <button class="tab-btn active" data-filter="all" type="button">전체</button>
+        <button class="tab-btn" data-filter="blind" type="button">블라인드</button>
+        <button class="tab-btn" data-filter="curtain" type="button">커튼</button>
+        <button class="tab-btn" data-filter="motor" type="button">전동 · 상업공간</button>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card" data-cat="blind">
+          <div class="product-img"><img src="blinds-wood.png" alt="우드 블라인드 시공"></div>
+          <div class="product-body">
+            <span class="product-tag">블라인드</span>
+            <h3 class="product-title">우드 블라인드</h3>
+            <p class="product-desc">천연 원목·오동·피나무 등 따뜻한 결감으로 거실과 서재의 분위기를 완성합니다.</p>
+            <div class="product-foot">
+              <span>시공 인기 1위</span>
+              <button class="product-link" type="button" data-pick="wood">견적에 담기</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-cat="blind">
+          <div class="product-img"><img src="combi-blind.png" alt="콤비 블라인드"></div>
+          <div class="product-body">
+            <span class="product-tag">블라인드</span>
+            <h3 class="product-title">콤비 블라인드 (기본)</h3>
+            <p class="product-desc">채광과 사생활 보호를 자유롭게 조절하는 실용적인 구성. 방염·암막 원단 선택 가능합니다.</p>
+            <div class="product-foot">
+              <span>가정·사무실 추천</span>
+              <button class="product-link" type="button" data-pick="combi">견적에 담기</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-cat="blind">
+          <div class="product-img"><img src="triple-shade.png" alt="트리플 쉐이드 블라인드"></div>
+          <div class="product-body">
+            <span class="product-tag">블라인드</span>
+            <h3 class="product-title">트리플 쉐이드</h3>
+            <p class="product-desc">부드러운 3중 구조로 빛을 은은하게 걸러주어 거실·안방을 호텔처럼 화사하게 연출합니다.</p>
+            <div class="product-foot">
+              <span>거실·안방 추천</span>
+              <button class="product-link" type="button" data-pick="triple">견적에 담기</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-cat="curtain">
+          <div class="product-img"><img src="curtain-linen.png" alt="맞춤 커튼 시공"></div>
+          <div class="product-body">
+            <span class="product-tag">커튼</span>
+            <h3 class="product-title">쉬폰 · 린넨 · 암막 커튼</h3>
+            <p class="product-desc">낮에는 부드러운 자연광을 들이고 밤에는 포근하게 빛을 막아주는 맞춤 제작 커튼.</p>
+            <div class="product-foot">
+              <span>맞춤 제작 · 시공</span>
+              <button class="product-link" type="button" data-pick="curtain">견적에 담기</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-cat="curtain">
+          <div class="product-img"><img src="curtain-double.png" alt="이중 커튼 시공"></div>
+          <div class="product-body">
+            <span class="product-tag">커튼</span>
+            <h3 class="product-title">형상기억 · 호텔 이중 커튼</h3>
+            <p class="product-desc">세탁 후에도 주름이 살아 있는 형상기억 가공과 99% 차광·속지 이중 구성을 제안합니다.</p>
+            <div class="product-foot">
+              <span><strong>실측 상담 안내</strong></span>
+              <button class="product-link" type="button" data-pick="curtain">견적에 담기</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-cat="motor">
+          <div class="product-img"><img src="office-motorized.png" alt="오피스 상가 전동 블라인드"></div>
+          <div class="product-body">
+            <span class="product-tag">전동 · 상업공간</span>
+            <h3 class="product-title">전동 시스템 · 상가·오피스</h3>
+            <p class="product-desc">리모컨·스마트홈 연동 전동 커튼/블라인드와 층고 높은 상가·사무실 대량 시공.</p>
+            <div class="product-foot">
+              <span>현장 맞춤 견적</span>
+              <button class="product-link" type="button" data-pick="triple">견적에 담기</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Estimate Calculator -->
+  <section id="estimate">
+    <div class="container">
+      <div class="sec-head">
+        <h2>간편 예상 견적</h2>
+        <p>대략적인 창 크기를 입력하시면 참고용 예상 범위를 바로 보여드립니다.</p>
+      </div>
+
+      <div class="calc-box">
+        <div class="field-grid">
+          <label class="field">
+            품목 선택
+            <select id="calcType">
+              <option value="combi">콤비 블라인드 (기본)</option>
+              <option value="triple">트리플 블라인드</option>
+              <option value="wood">우드 블라인드</option>
+              <option value="curtain">커튼 (맞춤 제작 · 높이 무관)</option>
+            </select>
+          </label>
+          <div class="field-row">
+            <label class="field">
+              가로 길이 (cm)
+              <input id="calcW" class="input" type="number" min="40" max="1200" step="10" value="300">
+            </label>
+            <label class="field">
+              세로 높이 (cm)
+              <input id="calcH" class="input" type="number" min="40" max="450" step="10" value="230">
+            </label>
+          </div>
+          <label class="field">
+            창 개수
+            <input id="calcQty" class="input" type="number" min="1" max="30" step="1" value="1">
+          </label>
+        </div>
+
+        <div class="calc-result">
+          <span class="calc-label">참고용 예상 금액</span>
+          <div class="calc-price" id="calcOutput">견적 확인을 눌러 주세요</div>
+          <p class="calc-detail" id="calcMeta">원하는 품목과 창 크기를 입력하신 뒤 아래 버튼을 누르시면 참고용 예상 금액을 확인하실 수 있습니다. (단가는 공개되지 않으며 방문 실측 시 정확한 견적을 안내해 드립니다.)</p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;">
+            <button id="showEstimate" class="btn btn-primary" type="button">예상 견적 확인</button>
+            <button id="applyEstimate" class="btn btn-outline" type="button">이 조건으로 실측 문의</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process & Service Area -->
+  <section id="area">
+    <div class="container">
+      <div class="sec-head">
+        <h2>진행 과정 및 시공 지역</h2>
+        <p>서울 남부와 경기 남부 지역을 중심으로 직접 실측부터 설치까지 책임 시공합니다.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <strong>간편 문의</strong>
+          <p>원하는 품목과 대략의 지역·일정을 남겨 주세요.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <strong>무료 방문 실측</strong>
+          <p>샘플북을 지참해 채광과 벽지 톤에 맞게 제안합니다.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <strong>맞춤 제작</strong>
+          <p>실측 치수 그대로 국내 공장에서 정밀 제작합니다.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <strong>깔끔 시공</strong>
+          <p>정해진 날 방문해 수평·마감까지 꼼꼼하게 설치합니다.</p>
+        </div>
+      </div>
+
+      <div class="region-grid">
+        <div class="region-card">
+          <h3>서울 남부</h3>
+          <p>강남 · 서초 · 송파 · 강동 · 동작 · 관악 · 금천 · 구로 · 영등포 · 양천 · 강서 전 지역</p>
+        </div>
+        <div class="region-card">
+          <h3>경기 남부</h3>
+          <p>수원 · 용인 · 성남(분당·판교) · 화성(동탄) · 오산 · 평택 · 안양 · 군포 · 의왕 · 과천 · 하남 · 광명 · 시흥 · 안산</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Consultation -->
+  <section id="consult">
+    <div class="container">
+      <div class="sec-head">
+        <h2>무료 실측 · 상담 신청</h2>
+        <p>빠른 상담은 <a href="tel:01067084623" style="font-weight:700;color:var(--ink);text-decoration:underline;">010-6708-4623</a> 또는 <a href="https://pf.kakao.com/_HcyDX/chat" style="font-weight:700;color:var(--ink);text-decoration:underline;">카카오 채널(@bomwoolblind)</a>로 편하게 연락 주세요.</p>
+      </div>
+
+      <div class="form-card">
+        <form id="consultForm" class="field-grid">
+          <div class="field-row">
+            <label class="field">
+              성함
+              <input id="fName" class="input" type="text" placeholder="예: 홍길동" required>
+            </label>
+            <label class="field">
+              연락처
+              <input id="fPhone" class="input" type="tel" placeholder="예: 010-0000-0000" required>
+            </label>
+          </div>
+          <div class="field-row">
+            <label class="field">
+              시공 지역
+              <input id="fRegion" class="input" type="text" placeholder="예: 화성 동탄 / 서울 서초" required>
+            </label>
+            <label class="field">
+              방문 희망일 (선택)
+              <input id="fDate" class="input" type="date">
+            </label>
+          </div>
+          <label class="field">
+            관심 품목 · 메모
+            <textarea id="fMemo" placeholder="예: 거실 우드 블라인드, 안방 이중 커튼 실측 희망합니다."></textarea>
+          </label>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <button type="submit" class="btn btn-primary">상담 신청 저장</button>
+            <a href="https://pf.kakao.com/_HcyDX/chat" class="btn btn-outline">카카오톡 문의</a>
+            <a href="tel:01067084623" class="btn btn-outline">바로 전화하기</a>
+          </div>
+          <div id="formStatus" class="form-status" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container foot-inner">
+    <div style="display:flex;align-items:center;gap:10px;">
+      <img src="logo.png" alt="봄울블라인드" style="width:28px;height:28px;border-radius:7px;object-fit:cover;border:1px solid var(--line);">
+      <span><strong style="color:var(--ink);">봄울블라인드</strong> · 서울남부 · 경기남부 맞춤 커튼·블라인드</span>
+    </div>
+    <span>문의: <a href="tel:01067084623" style="font-weight:600;color:var(--ink);">010-6708-4623</a> · <a href="https://pf.kakao.com/_HcyDX" style="font-weight:600;color:var(--ink);">카카오 채널 @bomwoolblind</a></span>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    const RATES = {
+      combi:   { name: "콤비 블라인드 (기본)", mode: "area",  unit: 15000 },
+      triple:  { name: "트리플 블라인드",      mode: "area",  unit: 20000 },
+      wood:    { name: "우드 블라인드",        mode: "area",  unit: 25000 },
+      curtain: { name: "커튼 (맞춤 제작)",     mode: "width", unit: 95000, stepCm: 130 }
+    };
+
+    const typeEl = document.getElementById("calcType");
+    const wEl = document.getElementById("calcW");
+    const hEl = document.getElementById("calcH");
+    const qEl = document.getElementById("calcQty");
+    const outEl = document.getElementById("calcOutput");
+    const metaEl = document.getElementById("calcMeta");
+    let hasRequestedEstimate = false;
+
+    function computeEstimate() {
+      const key = typeEl.value;
+      const rate = RATES[key] || RATES.combi;
+      const w = Math.max(40, Math.min(1200, Number(wEl.value) || 200));
+      const h = Math.max(40, Math.min(450, Number(hEl.value) || 200));
+      const qty = Math.max(1, Math.min(30, Math.floor(Number(qEl.value) || 1)));
+      if (rate.mode === "width") {
+        const panels = Math.max(1, Math.ceil(w / rate.stepCm));
+        const total = panels * rate.unit * qty;
+        return { rate, w, h, qty, total, detail: "가로 " + (w / 100).toFixed(1) + "m · " + qty + "창 기준 (커튼은 높이 무관 · 원단·레일·현장 조건에 따라 달라질 수 있습니다.)" };
+      }
+      const area = (w / 100) * (h / 100);
+      const total = Math.round((area * rate.unit * qty) / 100) * 100;
+      return { rate, w, h, qty, total, detail: "시공 면적 약 " + (area * qty).toFixed(1) + "㎡ · " + qty + "창 기준 (원단·부자재·현장 조건에 따라 달라질 수 있습니다.)" };
+    }
+
+    function syncHeightField() {
+      const rate = RATES[typeEl.value] || RATES.combi;
+      if (rate.mode === "width") {
+        hEl.disabled = true;
+        hEl.style.opacity = "0.5";
+      } else {
+        hEl.disabled = false;
+        hEl.style.opacity = "1";
+      }
+    }
+
+    function updateCalc(reveal) {
+      syncHeightField();
+      if (reveal) hasRequestedEstimate = true;
+      if (!hasRequestedEstimate) {
+        outEl.textContent = "견적 확인을 눌러 주세요";
+        metaEl.textContent = "원하는 품목과 창 크기를 입력하신 뒤 [예상 견적 확인]을 누르시면 참고용 예상 금액을 보여드립니다.";
+        return;
+      }
+      const res = computeEstimate();
+      outEl.textContent = "약 " + res.total.toLocaleString("ko-KR") + "원";
+      metaEl.textContent = res.detail;
+    }
+
+    [typeEl, wEl, hEl, qEl].forEach(el => el.addEventListener("input", () => updateCalc(false)));
+    document.getElementById("showEstimate").addEventListener("click", () => updateCalc(true));
+    updateCalc(false);
+
+    // Category filter tabs
+    const tabs = document.querySelectorAll(".tab-btn");
+    const cards = document.querySelectorAll(".product-card");
+    tabs.forEach(btn => {
+      btn.addEventListener("click", () => {
+        tabs.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        const f = btn.dataset.filter;
+        cards.forEach(c => {
+          c.hidden = (f !== "all" && c.dataset.cat !== f);
+        });
+      });
+    });
+
+    // Pick product -> jump to calculator
+    document.querySelectorAll("[data-pick]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const pick = btn.dataset.pick;
+        if (RATES[pick]) {
+          typeEl.value = pick;
+          syncHeightField();
+        }
+        document.getElementById("estimate").scrollIntoView({ behavior: "smooth" });
+      });
+    });
+
+    // Apply estimate -> consultation memo
+    const memoEl = document.getElementById("fMemo");
+    document.getElementById("applyEstimate").addEventListener("click", () => {
+      const res = computeEstimate();
+      outEl.textContent = "약 " + res.total.toLocaleString("ko-KR") + "원";
+      metaEl.textContent = res.detail;
+      hasRequestedEstimate = true;
+      memoEl.value = `[견적 문의] ${res.rate.name} / ${res.w}×${res.rate.mode === "width" ? "높이무관" : res.h}cm / ${res.qty}창 (약 ${res.total.toLocaleString("ko-KR")}원)`;
+      document.getElementById("consult").scrollIntoView({ behavior: "smooth" });
+    });
+
+    // Consultation form (saved individually in localStorage)
+    const form = document.getElementById("consultForm");
+    const status = document.getElementById("formStatus");
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const id = "inquiry_" + Date.now();
+      const payload = {
+        name: document.getElementById("fName").value.trim(),
+        phone: document.getElementById("fPhone").value.trim(),
+        region: document.getElementById("fRegion").value.trim(),
+        date: document.getElementById("fDate").value,
+        memo: memoEl.value.trim(),
+        at: new Date().toISOString()
+      };
+      try {
+        localStorage.setItem(id, JSON.stringify(payload));
+      } catch (_) {}
+      status.textContent = `${payload.name}님(${payload.region})의 상담 신청 내용이 시안에 임시 저장되었어요. 실제 운영 시에는 전화·카카오 채널·알림으로 연결해 드릴 수 있습니다.`;
+      status.classList.add("show");
+      form.reset();
+    });
+  })();
+</script>
+</body>
+</html>
